@@ -126,3 +126,4 @@ select{border:1.5px solid #8a95b8;border-radius:999px;background:#fff;min-height
   .dot.on circle:not(.hit){fill:#fff;filter:none}.dot.on text{fill:var(--ink)}.dot.on .fg{fill:#fff}.dot.open.on circle:not(.hit){stroke:#000}.dot.open.off.on circle:not(.hit){fill:#fff;stroke:#000;stroke-dasharray:4 3}.dot.open.off.on text{fill:#555}.nt.on ellipse,.nt.on text{fill:var(--ink)}.dot.move.on circle:not(.hit){fill:#15131b}.dot.move.on text{fill:#fff}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.cols{columns:2;column-gap:72px;max-width:none}.cols p{break-inside:avoid;margin:0 0 .9em}.cols .btn{margin:8px 0 0 6px}@media(max-width:860px){.cols{columns:1}.cols .btn{margin-left:0}}
