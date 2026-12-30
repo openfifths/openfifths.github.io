@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://openfifths.github.io/sitemap.xml
